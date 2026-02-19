@@ -12,14 +12,25 @@
 		14BB476A66F63A2362EE7689 /* Meeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5B14BC5FEE8196091CE745 /* Meeting.swift */; };
 		1902E462AED957B795D60058 /* Migrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2378FBDE36663BD4F2A79233 /* Migrations.swift */; };
 		1F59FA61B782F74EFF1061BC /* GranolaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C16837ED9D3B2D7A7422251 /* GranolaApp.swift */; };
+		21E54C3642A75F586799042E /* AIProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13C9D10B41ADB41081E48A /* AIProviderTests.swift */; };
+		33A89207B2BF7FA3160C5369 /* PromptTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330A0EB17751DAF5C581FFCD /* PromptTemplates.swift */; };
 		37C22FA429D59CA37E824E66 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F26AD243486911C9517A11 /* DatabaseManager.swift */; };
 		4A707E2996C137EED4E107DE /* Summary.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5EA82C702D73FCA4375D4DC /* Summary.swift */; };
+		514FD6C6FD010ECCF3514E49 /* OpenAIProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D8E763A7349432E488A963 /* OpenAIProvider.swift */; };
 		51646DCA982449662417492C /* FileStorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F87C30697144FF53F87253D /* FileStorageTests.swift */; };
+		5D9B49D6D747ACEEA4A3B620 /* DeepgramClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8283F3AA965DE4B7400139 /* DeepgramClient.swift */; };
+		6BBF1423119585F8A3A6C61E /* AIProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1CDB702286DFCD5A98C5A8 /* AIProvider.swift */; };
+		8D7EADFC6DDDC7939DF4335C /* AudioMixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60B2518935CBBDA3B4B4F6B /* AudioMixer.swift */; };
 		98824C32ACFCE18FD3DDEF37 /* TranscriptSegment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B132EA0A9F18C98E3AB39FA2 /* TranscriptSegment.swift */; };
 		9BEBCE50419F7EF9C5D10A63 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 9BE2CA286469D9D4AAC2C4E2 /* GRDB */; };
 		CABD4930A9380827C2633A8F /* ModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC394E8594ADB5341E7754BB /* ModelsTests.swift */; };
 		D2BAB90238610E219B99E8C1 /* GranolaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519E5670F5B1505CF1F86F39 /* GranolaTests.swift */; };
+		DB6C1309D2856C41D63E3368 /* ClaudeProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EAF28B42247D8976EB6443E /* ClaudeProvider.swift */; };
 		DBBAE3A672F7034CCBA87332 /* FileStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF7D931FD87E55283994E92E /* FileStorage.swift */; };
+		E0980EA93F1F99AC5389645A /* SystemAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A524D76E9300747B911FECB /* SystemAudioCapture.swift */; };
+		E88012A3910141B3A2FBA93F /* OllamaProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD3DCE39572B5A9A277647D3 /* OllamaProvider.swift */; };
+		F4DB348E8F5B33D55481127F /* MicrophoneCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA173B534A191FCF61D2B31 /* MicrophoneCapture.swift */; };
+		F9A7190C3F8154ECBE0C2B57 /* DeepgramClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4C6B538F236813D4354A48 /* DeepgramClientTests.swift */; };
 		FA587444F8F9D7371D54371B /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB64FD400EE0271D97DC4A3 /* ChatMessage.swift */; };
 /* End PBXBuildFile section */
 
@@ -37,20 +48,31 @@
 		0FB64FD400EE0271D97DC4A3 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
 		1C16837ED9D3B2D7A7422251 /* GranolaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GranolaApp.swift; sourceTree = "<group>"; };
 		2378FBDE36663BD4F2A79233 /* Migrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Migrations.swift; sourceTree = "<group>"; };
+		330A0EB17751DAF5C581FFCD /* PromptTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptTemplates.swift; sourceTree = "<group>"; };
 		4DBA055100341F7CC1DB9FCB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4EAF28B42247D8976EB6443E /* ClaudeProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeProvider.swift; sourceTree = "<group>"; };
 		519E5670F5B1505CF1F86F39 /* GranolaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GranolaTests.swift; sourceTree = "<group>"; };
+		5A524D76E9300747B911FECB /* SystemAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioCapture.swift; sourceTree = "<group>"; };
 		636CD2D58D558C59BF1A7275 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
 		6ABD543EA8A9301732066216 /* DatabaseManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManagerTests.swift; sourceTree = "<group>"; };
 		6B08FB7DBA56B4178C12F8C6 /* Granola.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Granola.entitlements; sourceTree = "<group>"; };
+		6E8283F3AA965DE4B7400139 /* DeepgramClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepgramClient.swift; sourceTree = "<group>"; };
 		7F00B68979FC045E7F7D4B3B /* GranolaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GranolaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E5B14BC5FEE8196091CE745 /* Meeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting.swift; sourceTree = "<group>"; };
 		97F26AD243486911C9517A11 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
 		9F87C30697144FF53F87253D /* FileStorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorageTests.swift; sourceTree = "<group>"; };
 		AC394E8594ADB5341E7754BB /* ModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsTests.swift; sourceTree = "<group>"; };
+		AC4C6B538F236813D4354A48 /* DeepgramClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepgramClientTests.swift; sourceTree = "<group>"; };
 		B132EA0A9F18C98E3AB39FA2 /* TranscriptSegment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptSegment.swift; sourceTree = "<group>"; };
+		C6D8E763A7349432E488A963 /* OpenAIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIProvider.swift; sourceTree = "<group>"; };
 		CB0726AD65C639256A56DFE5 /* Granola.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Granola.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB1CDB702286DFCD5A98C5A8 /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProvider.swift; sourceTree = "<group>"; };
+		CD3DCE39572B5A9A277647D3 /* OllamaProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OllamaProvider.swift; sourceTree = "<group>"; };
+		DDA173B534A191FCF61D2B31 /* MicrophoneCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneCapture.swift; sourceTree = "<group>"; };
 		DF7D931FD87E55283994E92E /* FileStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorage.swift; sourceTree = "<group>"; };
 		E5EA82C702D73FCA4375D4DC /* Summary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Summary.swift; sourceTree = "<group>"; };
+		E60B2518935CBBDA3B4B4F6B /* AudioMixer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMixer.swift; sourceTree = "<group>"; };
+		EE13C9D10B41ADB41081E48A /* AIProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProviderTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -77,7 +99,9 @@
 		1A2924FEA027C5397EAB9C1C /* GranolaTests */ = {
 			isa = PBXGroup;
 			children = (
+				EE13C9D10B41ADB41081E48A /* AIProviderTests.swift */,
 				6ABD543EA8A9301732066216 /* DatabaseManagerTests.swift */,
+				AC4C6B538F236813D4354A48 /* DeepgramClientTests.swift */,
 				9F87C30697144FF53F87253D /* FileStorageTests.swift */,
 				519E5670F5B1505CF1F86F39 /* GranolaTests.swift */,
 				AC394E8594ADB5341E7754BB /* ModelsTests.swift */,
@@ -94,6 +118,18 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		438C4436A5B267200C253458 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				CB1CDB702286DFCD5A98C5A8 /* AIProvider.swift */,
+				4EAF28B42247D8976EB6443E /* ClaudeProvider.swift */,
+				CD3DCE39572B5A9A277647D3 /* OllamaProvider.swift */,
+				C6D8E763A7349432E488A963 /* OpenAIProvider.swift */,
+				330A0EB17751DAF5C581FFCD /* PromptTemplates.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
 		46246480D7D5F63DC1538495 /* Database */ = {
 			isa = PBXGroup;
 			children = (
@@ -103,6 +139,16 @@
 			path = Database;
 			sourceTree = "<group>";
 		};
+		471AF9A5878803618F24ACBE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				438C4436A5B267200C253458 /* AI */,
+				95CE207AF156C6E627DEE732 /* Audio */,
+				B4C394426B8E64087AA67E35 /* Transcription */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
 		52F97E090C556E13D64EEAE7 /* Granola */ = {
 			isa = PBXGroup;
 			children = (
@@ -110,6 +156,7 @@
 				46246480D7D5F63DC1538495 /* Database */,
 				603F558F86CE1F97AD8BA843 /* Models */,
 				641B2E8DC1ED67B877332DFE /* Resources */,
+				471AF9A5878803618F24ACBE /* Services */,
 				D5F3B2DB8B6D35E4470BB210 /* Utilities */,
 			);
 			path = Granola;
@@ -134,6 +181,24 @@
 				4DBA055100341F7CC1DB9FCB /* Info.plist */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		95CE207AF156C6E627DEE732 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				E60B2518935CBBDA3B4B4F6B /* AudioMixer.swift */,
+				DDA173B534A191FCF61D2B31 /* MicrophoneCapture.swift */,
+				5A524D76E9300747B911FECB /* SystemAudioCapture.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		B4C394426B8E64087AA67E35 /* Transcription */ = {
+			isa = PBXGroup;
+			children = (
+				6E8283F3AA965DE4B7400139 /* DeepgramClient.swift */,
+			);
+			path = Transcription;
 			sourceTree = "<group>";
 		};
 		BA6260EE88F456CBBB3177B2 /* App */ = {
@@ -229,14 +294,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6BBF1423119585F8A3A6C61E /* AIProvider.swift in Sources */,
+				8D7EADFC6DDDC7939DF4335C /* AudioMixer.swift in Sources */,
 				FA587444F8F9D7371D54371B /* ChatMessage.swift in Sources */,
+				DB6C1309D2856C41D63E3368 /* ClaudeProvider.swift in Sources */,
 				37C22FA429D59CA37E824E66 /* DatabaseManager.swift in Sources */,
+				5D9B49D6D747ACEEA4A3B620 /* DeepgramClient.swift in Sources */,
 				DBBAE3A672F7034CCBA87332 /* FileStorage.swift in Sources */,
 				1F59FA61B782F74EFF1061BC /* GranolaApp.swift in Sources */,
 				14BB476A66F63A2362EE7689 /* Meeting.swift in Sources */,
+				F4DB348E8F5B33D55481127F /* MicrophoneCapture.swift in Sources */,
 				1902E462AED957B795D60058 /* Migrations.swift in Sources */,
 				09FF4B2B65AF72D285A92AC2 /* Note.swift in Sources */,
+				E88012A3910141B3A2FBA93F /* OllamaProvider.swift in Sources */,
+				514FD6C6FD010ECCF3514E49 /* OpenAIProvider.swift in Sources */,
+				33A89207B2BF7FA3160C5369 /* PromptTemplates.swift in Sources */,
 				4A707E2996C137EED4E107DE /* Summary.swift in Sources */,
+				E0980EA93F1F99AC5389645A /* SystemAudioCapture.swift in Sources */,
 				98824C32ACFCE18FD3DDEF37 /* TranscriptSegment.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -245,7 +319,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				21E54C3642A75F586799042E /* AIProviderTests.swift in Sources */,
 				10730B71F82900E7A1F4D7CC /* DatabaseManagerTests.swift in Sources */,
+				F9A7190C3F8154ECBE0C2B57 /* DeepgramClientTests.swift in Sources */,
 				51646DCA982449662417492C /* FileStorageTests.swift in Sources */,
 				D2BAB90238610E219B99E8C1 /* GranolaTests.swift in Sources */,
 				CABD4930A9380827C2633A8F /* ModelsTests.swift in Sources */,
