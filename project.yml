@@ -1,0 +1,38 @@
+name: Granola
+options:
+  bundleIdPrefix: com.granola
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+packages:
+  GRDB:
+    url: https://github.com/groue/GRDB.swift
+    from: "7.0.0"
+
+targets:
+  Granola:
+    type: application
+    platform: macOS
+    sources: [Granola]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.granola.app
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_FILE: Granola/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Granola/Resources/Granola.entitlements
+        SWIFT_VERSION: "5.9"
+    dependencies:
+      - package: GRDB
+
+  GranolaTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [GranolaTests]
+    dependencies:
+      - target: Granola
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"

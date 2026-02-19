@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F59FA61B782F74EFF1061BC /* GranolaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C16837ED9D3B2D7A7422251 /* GranolaApp.swift */; };
+		9BEBCE50419F7EF9C5D10A63 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 9BE2CA286469D9D4AAC2C4E2 /* GRDB */; };
+		D2BAB90238610E219B99E8C1 /* GranolaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519E5670F5B1505CF1F86F39 /* GranolaTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		103CC1FC93669B5F9A5E3148 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 656E904F37B700E5008FA0F9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB886B71F9998D183CCEB2A6;
+			remoteInfo = Granola;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1C16837ED9D3B2D7A7422251 /* GranolaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GranolaApp.swift; sourceTree = "<group>"; };
+		4DBA055100341F7CC1DB9FCB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		519E5670F5B1505CF1F86F39 /* GranolaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GranolaTests.swift; sourceTree = "<group>"; };
+		6B08FB7DBA56B4178C12F8C6 /* Granola.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Granola.entitlements; sourceTree = "<group>"; };
+		7F00B68979FC045E7F7D4B3B /* GranolaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GranolaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB0726AD65C639256A56DFE5 /* Granola.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Granola.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D9D1078A6CDDAF204C14FF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEBCE50419F7EF9C5D10A63 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0411B141B69F13FB9A033AAB = {
+			isa = PBXGroup;
+			children = (
+				52F97E090C556E13D64EEAE7 /* Granola */,
+				1A2924FEA027C5397EAB9C1C /* GranolaTests */,
+				24C82F11E2C34E63D60E8E8B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A2924FEA027C5397EAB9C1C /* GranolaTests */ = {
+			isa = PBXGroup;
+			children = (
+				519E5670F5B1505CF1F86F39 /* GranolaTests.swift */,
+			);
+			path = GranolaTests;
+			sourceTree = "<group>";
+		};
+		24C82F11E2C34E63D60E8E8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CB0726AD65C639256A56DFE5 /* Granola.app */,
+				7F00B68979FC045E7F7D4B3B /* GranolaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52F97E090C556E13D64EEAE7 /* Granola */ = {
+			isa = PBXGroup;
+			children = (
+				BA6260EE88F456CBBB3177B2 /* App */,
+				641B2E8DC1ED67B877332DFE /* Resources */,
+			);
+			path = Granola;
+			sourceTree = "<group>";
+		};
+		641B2E8DC1ED67B877332DFE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6B08FB7DBA56B4178C12F8C6 /* Granola.entitlements */,
+				4DBA055100341F7CC1DB9FCB /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BA6260EE88F456CBBB3177B2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1C16837ED9D3B2D7A7422251 /* GranolaApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAE4AAB77D158F195D5274E6 /* GranolaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C826A8EF78CD99C03DD4DE6 /* Build configuration list for PBXNativeTarget "GranolaTests" */;
+			buildPhases = (
+				F15FA571F91125C83D10BF5A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2C6D59DFC9E328FAF5AD870E /* PBXTargetDependency */,
+			);
+			name = GranolaTests;
+			packageProductDependencies = (
+			);
+			productName = GranolaTests;
+			productReference = 7F00B68979FC045E7F7D4B3B /* GranolaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB886B71F9998D183CCEB2A6 /* Granola */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63B6FFAE265CB07872BEE0EC /* Build configuration list for PBXNativeTarget "Granola" */;
+			buildPhases = (
+				3DAFFCF94BD0773A79C8B9B9 /* Sources */,
+				3D9D1078A6CDDAF204C14FF6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Granola;
+			packageProductDependencies = (
+				9BE2CA286469D9D4AAC2C4E2 /* GRDB */,
+			);
+			productName = Granola;
+			productReference = CB0726AD65C639256A56DFE5 /* Granola.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		656E904F37B700E5008FA0F9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 39DA92FB8DA5AF9B4A372E60 /* Build configuration list for PBXProject "Granola" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0411B141B69F13FB9A033AAB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				825CC6168669AADA5602C47D /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EB886B71F9998D183CCEB2A6 /* Granola */,
+				AAE4AAB77D158F195D5274E6 /* GranolaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3DAFFCF94BD0773A79C8B9B9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F59FA61B782F74EFF1061BC /* GranolaApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F15FA571F91125C83D10BF5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2BAB90238610E219B99E8C1 /* GranolaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2C6D59DFC9E328FAF5AD870E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB886B71F9998D183CCEB2A6 /* Granola */;
+			targetProxy = 103CC1FC93669B5F9A5E3148 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		61C19211AF49DC3627AD43EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.granola.GranolaTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Granola.app/Contents/MacOS/Granola";
+			};
+			name = Release;
+		};
+		6AED834D5FFFFB6DDEDBA60B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Granola/Resources/Granola.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Granola/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.granola.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		9D0235D18DCC04C60532A4D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A480E6C63ADD27ABA4D5DA09 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.granola.GranolaTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Granola.app/Contents/MacOS/Granola";
+			};
+			name = Debug;
+		};
+		D950E2535D5D9992B8A077D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Granola/Resources/Granola.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Granola/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.granola.app;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		E96AC36EB983DDD194E9D344 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39DA92FB8DA5AF9B4A372E60 /* Build configuration list for PBXProject "Granola" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E96AC36EB983DDD194E9D344 /* Debug */,
+				9D0235D18DCC04C60532A4D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		63B6FFAE265CB07872BEE0EC /* Build configuration list for PBXNativeTarget "Granola" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D950E2535D5D9992B8A077D0 /* Debug */,
+				6AED834D5FFFFB6DDEDBA60B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6C826A8EF78CD99C03DD4DE6 /* Build configuration list for PBXNativeTarget "GranolaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A480E6C63ADD27ABA4D5DA09 /* Debug */,
+				61C19211AF49DC3627AD43EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		825CC6168669AADA5602C47D /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9BE2CA286469D9D4AAC2C4E2 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 825CC6168669AADA5602C47D /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 656E904F37B700E5008FA0F9 /* Project object */;
+}
