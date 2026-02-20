@@ -2,7 +2,7 @@ name: Granola
 options:
   bundleIdPrefix: com.granola
   deploymentTarget:
-    macOS: "13.0"
+    macOS: "14.0"
   xcodeVersion: "15.0"
   generateEmptyDirectories: true
 
