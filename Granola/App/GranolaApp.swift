@@ -8,6 +8,9 @@ struct GranolaApp: App {
         MenuBarExtra("Granola", systemImage: "waveform") {
             MenuBarView()
                 .environmentObject(appState)
+                .onAppear {
+                    appState.registerGlobalHotkeys()
+                }
         }
 
         Window("Meeting", id: "meeting") {

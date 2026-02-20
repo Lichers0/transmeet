@@ -1,3 +1,4 @@
+import AppKit
 import Foundation
 import SwiftUI
 
@@ -49,6 +50,24 @@ final class AppState: ObservableObject {
         case "openai": return OpenAIProvider(apiKey: openaiApiKey)
         case "ollama": return OllamaProvider()
         default: return ClaudeProvider(apiKey: claudeApiKey)
+        }
+    }
+
+    // Register global hotkeys for the app (Cmd+Shift+R toggles recording)
+    func registerGlobalHotkeys() {
+        NSEvent.addGlobalMonitorForEvents(matching: .keyDown) { [weak self] event in
+            guard let self else { return }
+            if event.modifierFlags.contains([.command, .shift]) && event.keyCode == 15 { // R key
+                Task { @MainActor in
+                    if self.meetingManager.isRecording {
+                        try? await self.meetingManager.stopRecording()
+                    } else {
+                        try? await self.meetingManager.startRecording(
+                            deepgramApiKey: self.deepgramApiKey
+                        )
+                    }
+                }
+            }
         }
     }
 }
